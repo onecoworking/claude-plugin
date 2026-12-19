@@ -1,0 +1,24 @@
+{
+  "name": "one-coworking",
+  "displayName": "One Coworking",
+  "version": "1.0.0",
+  "description": "Find coworking day passes, meeting rooms and private offices in 300+ European cities, get booking links with the date and party size filled in, and get office quotes that One Coworking asks for and negotiates, free for you.",
+  "author": {
+    "name": "One Coworking",
+    "email": "hello@onecoworking.com",
+    "url": "https://www.onecoworking.com"
+  },
+  "homepage": "https://www.onecoworking.com/ai-assistants",
+  "repository": "https://github.com/onecoworking/claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.onecoworking.com/privacy",
+  "keywords": [
+    "coworking",
+    "office space",
+    "flexible office",
+    "meeting rooms",
+    "day pass",
+    "workspace",
+    "europe"
+  ]
+}

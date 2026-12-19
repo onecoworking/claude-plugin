@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "one-coworking": {
+      "type": "http",
+      "url": "https://www.onecoworking.com/api/mcp"
+    }
+  }
+}
